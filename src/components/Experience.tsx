@@ -4,28 +4,22 @@ import { motion } from "framer-motion";
 
 const timeline = [
   {
-    period: "2023 — Present",
-    role: "Senior Frontend Engineer",
-    company: "Arvie Design Studio",
-    description: "Leading frontend development for enterprise design systems and SaaS products with Next.js and TypeScript.",
+    period: "Mar 2025 — Present",
+    role: "Junior API Web Developer",
+    company: "M Lhuillier",
+    description: "Maintain the integration layer that connects internal services to an upstream API for partner transactions. Add features for internal teams, investigate transaction issues, and test new and existing endpoints with Postman.",
   },
   {
-    period: "2021 — 2023",
-    role: "Full Stack Developer",
-    company: "Nexus Digital Agency",
-    description: "Architected real-time client dashboards and implemented micro-service backends using Node.js & PostgreSQL.",
-  },
-  {
-    period: "2019 — 2021",
-    role: "UI/UX Designer & Engineer",
-    company: "Lumina Labs",
-    description: "Created interactive component libraries, wireframes, and design specs for client web apps.",
+    period: "Apr — Dec 2024",
+    role: "Software Developer Intern",
+    company: "M Lhuillier Technology Group",
+    description: "Worked with the development team to implement and test frontend and backend features against client requirements.",
   },
 ];
 
 export function Experience() {
   return (
-    <section className="py-28 px-6 md:px-12 max-w-7xl mx-auto border-t border-neutral-200 dark:border-white/5">
+    <section id="experience" className="py-28 px-6 md:px-12 max-w-7xl mx-auto border-t border-neutral-200 dark:border-white/5">
       <div className="mb-16">
         <span className="text-xs uppercase tracking-[0.25em] font-mono text-cyan-600 dark:text-cyan-400">
           Journey

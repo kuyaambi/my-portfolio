@@ -5,12 +5,6 @@ import Image from "next/image";
 import { Download } from "lucide-react";
 import profileImage from "../../public/profile.jpg";
 
-const stats = [
-  { label: "Years Experience", value: "3+" },
-  { label: "Projects Completed", value: "10+" },
-  { label: "Satisfied Clients", value: "15+" },
-];
-
 export function About() {
   return (
     <section id="about" className="py-28 px-6 md:px-12 max-w-7xl mx-auto border-t border-neutral-200 dark:border-white/5">
@@ -45,26 +39,16 @@ export function About() {
             About Me
           </span>
           <h2 className="text-3xl sm:text-5xl font-serif text-neutral-900 dark:text-white">
-            Driven by Innovation, Built for Impact.
+            Backend development and API integration.
           </h2>
 
           <p className="text-sm text-neutral-600 dark:text-neutral-400 font-light leading-relaxed">
-            I design and develop digital experiences that balance aesthetics, performance, and functionality. Specializing in full-stack development, I transform ideas into fast, scalable, and user-focused applications that are crafted with precision and built for growth.
+            I started at M Lhuillier as a software development intern in 2024. Today I work on the APIs behind transactions. When a transaction has an unclear outcome, I trace the request through our services and work with my team lead to understand what happened.
           </p>
 
-          {/* Stats */}
-          <div className="grid grid-cols-3 gap-4 py-6 border-y border-neutral-200 dark:border-white/10">
-            {stats.map((s) => (
-              <div key={s.label}>
-                <span className="text-2xl sm:text-4xl font-serif font-bold text-neutral-900 dark:text-white">
-                  {s.value}
-                </span>
-                <p className="text-[10px] uppercase font-mono tracking-wider text-neutral-500 mt-1">
-                  {s.label}
-                </p>
-              </div>
-            ))}
-          </div>
+          <p className="text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed">
+            I use GitHub Copilot and Claude to help draft code. I review the changes and verify the behavior locally or with Postman.
+          </p>
 
           <div>
             <a

@@ -16,8 +16,8 @@ export function Footer() {
       </div>
 
       <div className="flex items-center gap-6 text-xs text-neutral-600 dark:text-neutral-400">
-        <Link href="#works" className="hover:text-neutral-900 dark:hover:text-white transition-colors">Works</Link>
-        <Link href="#services" className="hover:text-neutral-900 dark:hover:text-white transition-colors">Services</Link>
+        <Link href="#works" className="hover:text-neutral-900 dark:hover:text-white transition-colors">Projects</Link>
+        <Link href="#experience" className="hover:text-neutral-900 dark:hover:text-white transition-colors">Experience</Link>
         <Link href="#about" className="hover:text-neutral-900 dark:hover:text-white transition-colors">About</Link>
         <Link href="#contact" className="hover:text-neutral-900 dark:hover:text-white transition-colors">Contact</Link>
       </div>

@@ -4,20 +4,20 @@ import { motion } from "framer-motion";
 
 const categories = [
   {
+    title: "Backend & APIs",
+    skills: ["TypeScript", "JavaScript", "NestJS", "Express.js", "API integration", "MySQL"],
+  },
+  {
     title: "Frontend",
-    skills: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion", "HTML/CSS"],
+    skills: ["React", "Next.js", "HTML", "CSS"],
   },
   {
-    title: "Backend",
-    skills: ["Node.js", "Express", "Python", "FastAPI", "GraphQL", "REST APIs"],
+    title: "Development tools",
+    skills: ["Postman", "Git", "GitHub", "Docker (personal projects)"],
   },
   {
-    title: "Database & Cloud",
-    skills: ["PostgreSQL", "MongoDB", "Prisma", "Docker", "AWS", "Vercel"],
-  },
-  {
-    title: "Design & Tools",
-    skills: ["Figma", "Design Systems", "Git", "Jest", "CI/CD", "Accessibility (a11y)"],
+    title: "AI assistants",
+    skills: ["GitHub Copilot", "Claude"],
   },
 ];
 

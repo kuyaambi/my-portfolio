@@ -38,7 +38,7 @@ export function Hero() {
           >
             <span className="h-2 w-2 rounded-full bg-emerald-500 dark:bg-emerald-400 animate-pulse" />
             <span className="text-[11px] font-medium tracking-widest uppercase text-neutral-700 dark:text-neutral-300">
-              Available for new projects
+              Cebu, Philippines
             </span>
           </motion.div>
 
@@ -49,9 +49,9 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.3 }}
             className="text-4xl sm:text-6xl xl:text-7xl font-serif tracking-tight text-neutral-900 dark:text-white leading-[1.1]"
           >
-            Engineering Seamless Experiences{" "}
+            Arvie Ingal{" "}
             <em className="italic font-light text-cyan-600 dark:text-cyan-200">
-              Through Code and Creativity.
+              Software Developer
             </em>
           </motion.h1>
 
@@ -62,9 +62,7 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="text-base sm:text-lg text-neutral-600 dark:text-neutral-400 max-w-xl font-light leading-relaxed"
           >
-            Delivering impactful digital experiences through clean code,
-            intuitive interfaces, and scalable full-stack solutions engineered
-            for performance and usability.
+            I build and maintain transaction APIs at M Lhuillier, connecting internal services to external partners.
           </motion.p>
 
           {/* CTAs */}
@@ -77,23 +75,6 @@ export function Hero() {
             <CTAButtons />
           </motion.div>
 
-          {/* Client Logos / Proof Section */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 1, delay: 0.8 }}
-            className="mt-8 pt-8 border-t border-neutral-200 dark:border-white/10 w-full"
-          >
-            <span className="text-[10px] uppercase tracking-[0.2em] text-neutral-500 dark:text-neutral-500 font-mono block mb-4">
-              Trusted by industry leaders
-            </span>
-            <div className="flex flex-wrap items-center gap-8 text-neutral-400 dark:text-neutral-500 font-serif text-sm tracking-widest">
-              <span>VELOCITY</span>
-              <span>NEXUS</span>
-              <span>ORBIT</span>
-              <span>LUMINA</span>
-            </div>
-          </motion.div>
         </motion.div>
 
         {/* Visual Column / Portrait Card */}
@@ -110,7 +91,7 @@ export function Hero() {
             <Image
               //   src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=1000"
               src={profileImage}
-              alt="Portrait"
+              alt="Arvie Ingal"
               fill
               priority
               className="object-cover object-center grayscale hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100"
@@ -130,7 +111,7 @@ export function Hero() {
                   Role
                 </p>
                 <p className="text-xs font-semibold text-neutral-900 dark:text-white">
-                  FullStack Developer
+                  Junior API Web Developer
                 </p>
               </div>
             </motion.div>
@@ -154,7 +135,7 @@ export function Hero() {
                   Stack
                 </p>
                 <p className="text-xs font-semibold text-neutral-900 dark:text-white">
-                  Next.js & TypeScript
+                  NestJS & TypeScript
                 </p>
               </div>
             </motion.div>

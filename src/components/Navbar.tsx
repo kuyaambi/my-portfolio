@@ -7,8 +7,8 @@ import Link from "next/link";
 import { ThemeToggle } from "./ThemeToggle";
 
 const navLinks = [
-  { name: "Works", href: "#works" },
-  { name: "Services", href: "#services" },
+  { name: "Projects", href: "#works" },
+  { name: "Experience", href: "#experience" },
   { name: "About", href: "#about" },
   { name: "Contact", href: "#contact" },
 ];
