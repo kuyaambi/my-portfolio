@@ -6,7 +6,7 @@ import Image from "next/image";
 import { Code, PenTool } from "lucide-react";
 import { CTAButtons } from "./CTAButtons";
 import { ScrollIndicator } from "./ScrollIndicator";
-import profileImage from "../../public/profile.jpg";
+import profileImage from "../../public/profile.png";
 
 export function Hero() {
   const containerRef = useRef<HTMLDivElement>(null);

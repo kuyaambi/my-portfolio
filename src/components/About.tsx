@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { Download } from "lucide-react";
-import profileImage from "../../public/profile.jpg";
+import profileImage from "../../public/profile.png";
 
 export function About() {
   return (
